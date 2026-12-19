@@ -1,0 +1,24 @@
+[project]
+name = "support-kb-rag"
+version = "0.1.0"
+description = "Retrieval for a support knowledge base: embeddings, hybrid search, reranking and retrieval evals."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+models = ["sentence-transformers>=3"]
+
+[project.scripts]
+kbrag = "kbrag.cli:main"
+
+[tool.setuptools]
+packages = ["kbrag"]
+
+[tool.setuptools.package-data]
+kbrag = ["rerank_weights.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
