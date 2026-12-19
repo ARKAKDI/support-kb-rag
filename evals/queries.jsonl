@@ -1,0 +1,48 @@
+{"id": "d01", "split": "dev", "query": "customer says refund hasnt arrived after a week", "relevant": ["refunds#how-long-refunds-take"], "tags": ["paraphrase", "typo"]}
+{"id": "d02", "split": "dev", "query": "how do I check a webhook really came from paylane", "relevant": ["webhooks#verifying-signatures"], "tags": ["paraphrase"]}
+{"id": "d03", "split": "dev", "query": "why is my first payout taking so long", "relevant": ["payout-schedule#your-first-payout"], "tags": ["keyword"]}
+{"id": "d04", "split": "dev", "query": "getting 429 errors from the api", "relevant": ["rate-limits#rate-limits", "rate-limits#handling-429-responses"], "tags": ["keyword"]}
+{"id": "d05", "split": "dev", "query": "what does do_not_honor mean", "relevant": ["declines#why-a-card-is-declined"], "tags": ["code"]}
+{"id": "d06", "split": "dev", "query": "can I refund an order from 8 months ago", "relevant": ["refunds#time-limit-for-refunds"], "tags": ["paraphrase"]}
+{"id": "d07", "split": "dev", "query": "do we get the €15 back if we win the chargeback", "relevant": ["disputes#outcomes-and-the-dispute-fee"], "tags": ["keyword"]}
+{"id": "d08", "split": "dev", "query": "the bank sent the payout back", "relevant": ["payout-failures#what-happens-to-the-money", "payout-failures#why-a-payout-fails"], "tags": ["paraphrase"]}
+{"id": "d09", "split": "dev", "query": "give the accountant access without letting them refund", "relevant": ["team-security#team-roles"], "tags": ["paraphrase"]}
+{"id": "d10", "split": "dev", "query": "same order got charged twice after a timeout", "relevant": ["idempotency#why-use-idempotency-keys"], "tags": ["paraphrase"]}
+{"id": "d11", "split": "dev", "query": "how much do you charge for US cards", "relevant": ["fees#card-processing-fees"], "tags": ["paraphrase"]}
+{"id": "d12", "split": "dev", "query": "customer can't finish the bank app confirmation step", "relevant": ["3d-secure#failed-authentication"], "tags": ["paraphrase"]}
+{"id": "d13", "split": "dev", "query": "lost my phone with the authenticator", "relevant": ["team-security#two-factor-authentication"], "tags": ["paraphrase"]}
+{"id": "d14", "split": "dev", "query": "documents for the company owners", "relevant": ["verification#what-we-need-to-verify"], "tags": ["keyword"]}
+{"id": "d15", "split": "dev", "query": "subscription renewal failed what now", "relevant": ["subscriptions#failed-renewal-payments"], "tags": ["keyword"]}
+{"id": "d16", "split": "dev", "query": "refund amount in euros is different from what we received in dollars", "relevant": ["currencies#exchange-rates"], "tags": ["paraphrase"]}
+{"id": "t01", "split": "test", "query": "how many days until the customer sees the refund", "relevant": ["refunds#how-long-refunds-take"], "tags": ["keyword"]}
+{"id": "t02", "split": "test", "query": "payout failed wrong iban", "relevant": ["payout-failures#why-a-payout-fails"], "tags": ["keyword"]}
+{"id": "t03", "split": "test", "query": "customer claims they never made this purchase, how do I fight it", "relevant": ["disputes#responding-to-a-dispute", "disputes#what-a-dispute-is"], "tags": ["paraphrase"]}
+{"id": "t04", "split": "test", "query": "when do I get paid for todays sales", "relevant": ["payout-schedule#standard-payout-schedule"], "tags": ["paraphrase"]}
+{"id": "t05", "split": "test", "query": "is the processing fee returned when I refund", "relevant": ["refunds#fees-on-refunded-payments"], "tags": ["keyword"]}
+{"id": "t06", "split": "test", "query": "webhook endpoint keeps timing out", "relevant": ["webhooks#setting-up-an-endpoint", "webhooks#retries-and-missed-events"], "tags": ["keyword"]}
+{"id": "t07", "split": "test", "query": "we got the same event twice", "relevant": ["webhooks#duplicate-and-out-of-order-events"], "tags": ["paraphrase"]}
+{"id": "t08", "split": "test", "query": "should I retry a stolen card decline", "relevant": ["declines#soft-and-hard-declines"], "tags": ["keyword"]}
+{"id": "t09", "split": "test", "query": "our secret key was pushed to github by mistake", "relevant": ["api-keys#rotating-a-secret-key", "team-security#suspicious-activity"], "tags": ["paraphrase"]}
+{"id": "t10", "split": "test", "query": "giving a reporting tool read only access to payments", "relevant": ["api-keys#restricted-keys"], "tags": ["keyword"]}
+{"id": "t11", "split": "test", "query": "401 unauthorized when calling the api", "relevant": ["api-keys#authentication-errors"], "tags": ["code"]}
+{"id": "t12", "split": "test", "query": "who is liable for fraud after 3ds", "relevant": ["3d-secure#liability-shift"], "tags": ["keyword"]}
+{"id": "t13", "split": "test", "query": "do small payments need sca", "relevant": ["3d-secure#when-3d-secure-is-required"], "tags": ["paraphrase"]}
+{"id": "t14", "split": "test", "query": "payouts on hold, verification still pending", "relevant": ["verification#how-long-verification-takes", "payout-failures#payouts-paused-by-paylane"], "tags": ["keyword"]}
+{"id": "t15", "split": "test", "query": "why was my passport rejected", "relevant": ["verification#rejected-documents"], "tags": ["paraphrase"]}
+{"id": "t16", "split": "test", "query": "how do I change the bank account for payouts", "relevant": ["payout-failures#updating-bank-details"], "tags": ["keyword"]}
+{"id": "t17", "split": "test", "query": "fee for converting currency", "relevant": ["fees#currency-conversion", "currencies#exchange-rates"], "tags": ["keyword"]}
+{"id": "t18", "split": "test", "query": "which currencies can I get paid out in", "relevant": ["payout-schedule#payout-currencies", "currencies#settlement-currencies"], "tags": ["paraphrase"]}
+{"id": "t19", "split": "test", "query": "card got declined by your fraud system", "relevant": ["declines#paylane-fraud-blocks"], "tags": ["paraphrase"]}
+{"id": "t20", "split": "test", "query": "what should the checkout say when the bank declines", "relevant": ["declines#what-to-tell-the-customer"], "tags": ["paraphrase"]}
+{"id": "t21", "split": "test", "query": "error 409 idempotency", "relevant": ["idempotency#conflict-errors"], "tags": ["code"]}
+{"id": "t22", "split": "test", "query": "how long is an idempotency key valid", "relevant": ["idempotency#how-keys-work"], "tags": ["keyword"]}
+{"id": "t23", "split": "test", "query": "payout didn't come on a monday that was a holiday", "relevant": ["payout-schedule#bank-holidays-and-weekends"], "tags": ["paraphrase"]}
+{"id": "t24", "split": "test", "query": "customer's card expired and the subscription keeps failing", "relevant": ["subscriptions#expired-and-replaced-cards", "subscriptions#failed-renewal-payments"], "tags": ["paraphrase"]}
+{"id": "t25", "split": "test", "query": "stop a subscription but let them use the rest of the month", "relevant": ["subscriptions#cancelling-a-subscription"], "tags": ["paraphrase"]}
+{"id": "t26", "split": "test", "query": "partial refund twice on one order", "relevant": ["refunds#issuing-a-refund"], "tags": ["keyword"]}
+{"id": "t27", "split": "test", "query": "instant payout price", "relevant": ["fees#other-fees"], "tags": ["keyword"]}
+{"id": "t28", "split": "test", "query": "bank warned the payment is fraud before any chargeback", "relevant": ["disputes#inquiries-and-early-fraud-warnings"], "tags": ["paraphrase"]}
+{"id": "t29", "split": "test", "query": "can I close my account if there are disputes open", "relevant": ["team-security#closing-your-account"], "tags": ["keyword"]}
+{"id": "t30", "split": "test", "query": "api returning 503, should I retry", "relevant": ["rate-limits#server-errors"], "tags": ["code"]}
+{"id": "t31", "split": "test", "query": "support asks for a request id", "relevant": ["rate-limits#request-ids"], "tags": ["keyword"]}
+{"id": "t32", "split": "test", "query": "volume discount for big merchants", "relevant": ["fees#custom-pricing"], "tags": ["paraphrase"]}
